@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Видеоплеер</title>
+    <link rel="stylesheet" href="font-awesome/css/font-awesome.min.css">
+    <style>
+    .player-window {
+      background: black;
+      display: inline-flex;
+      box-shadow: 0 0 10px rgba(0,0,0,1);
+    }
+    .player {
+      width: 800px;
+      height: 600px;
+      display: flex;
+      flex-direction: column;
+    }
+    .video-screen {
+      flex-grow: 1;
+    }
+    .controls {
+      display: flex;
+    }
+    .button-white {
+      border-style: none;
+      cursor: pointer;
+      margin: 10px;
+      background-color: transparent;
+      color: white;
+      font-size: large;
+    }
+    .margin-space {
+      flex-grow: 1;
+    }
+    </style>
+
+</head>
+<body>
+
+<div class="player-window">
+  <div id="player" class="player">
+    <div class="js-video-container video-screen"></div>
+    <div class="controls">
+      <button class="js-play-button button-white">
+        <i class="fa fa-play" aria-hidden="true"></i>
+      </button>
+      <button class="js-pause-button button-white">
+        <i class="fa fa-pause" aria-hidden="true"></i>
+      </button>
+      <button class="js-volume-button button-white">
+        <i class="fa fa-volume-up" aria-hidden="true"></i>
+      </button>
+      <button class="js-mute-button button-white">
+        <i class="fa fa-volume-off" aria-hidden="true"></i>
+      </button>
+      <div class="margin-space"></div>
+      <button class="js-fullscreen-button button-white">
+        <i class="fa fa-expand" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://unpkg.com/playable@2.10.3/dist/statics/playable.bundle.min.js"></script>
+<script src="player.js"></script>
+
+<script type="text/javascript">
+    createPlayer({
+        elementId: 'player',
+        src: 'https://dvmn.org/media/filer_public/78/db/78db3456-3fd3-4504-9ed9-d2d1fd843c0b/highest_peak.mp4'
+    });
+</script>
+
+</body>
+</html>
