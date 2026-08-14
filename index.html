@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <link rel="icon" href="img/favicon.ico" type="image/ico">
   <meta charset="UTF-8">
   <title>Видеоплеер</title>
@@ -39,8 +42,17 @@
     .vp-button-white[hidden] {
       display: none;
     }
-    .margin-space {
+    .vp-timeline {
       flex-grow: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .vp-duration {
+    color: white;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 15px;
     }
   </style>
 
@@ -63,9 +75,16 @@
       <button class="js-mute-button vp-button-white">
         <i class="fa fa-volume-up" style="font-size: 19px;" aria-hidden="true"></i>
       </button>
-      <div class="margin-space"></div>
+      <div class="vp-timeline">
+        <div class="vp-duration">
+          <span class="js-current-time"></span>
+        </div>
+        <div class="vp-duration">
+          <span class="js-duration"></span>
+        </div>
+      </div>
       <button class="js-fullscreen-button vp-button-white">
-        <i class="fa fa-expand" aria-hidden="true"></i>
+        <i class="fa fa-expand" style="font-size: 19px;" aria-hidden="true"></i>
       </button>
     </div>
   </div>
