@@ -82,7 +82,6 @@ function createPlayer({
     }
 
     function toggleVolumeMuteBtns(){
-      console.log('volume =', player.getVolume());
       if (player.getVolume() > 0){
         activateMuteBtn();
       } else {
