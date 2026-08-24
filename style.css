@@ -1,0 +1,81 @@
+    body {
+      margin: 8px;
+    }
+    .vp-player-window {
+      background: black;
+      display: inline-flex;
+      box-shadow: 0 0 10px rgba(0,0,0,1);
+    }
+    .vp-player {
+      width: 800px;
+      height: 600px;
+      display: flex;
+      flex-direction: column;
+    }
+    .vp-video-screen {
+      flex-grow: 1;
+    }
+    .vp-controls-panel {
+      display: flex;
+      padding: 2px;
+      column-gap: 7px;
+    }
+    .vp-button-white {
+      border-style: none;
+      width: 31px;
+      height: 40px;
+      cursor: pointer;
+      background-color: transparent;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      outline: none;
+      font-size: 19px;
+    }
+    .vp-button-white[hidden] {
+      display: none;
+    }
+    .vp-timeline {
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+    }
+    .vp-duration {
+    color: white;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 15px;
+    }
+    .vp-progress {
+    flex-grow: 1;
+    height: 4px;
+    border-radius: 30px;
+    margin: 9px;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    }
+    .vp-progress:hover .vp-slider-dot {
+    opacity: 1;
+    transition-timing-function: ease-in;
+    }
+    .vp-progress-slider {
+      height: 100%;
+      background-color: #f8104d;
+      border-radius: 30px;
+    }
+    .vp-slider-dot {
+    opacity: 0;
+    transition: 0.3s;
+    transition-timing-function: ease-out;
+    height: 8px;
+    width: 8px;
+    margin-left: -7px;
+    border-radius: 50%;
+    border-width: 3px;
+    background-color: #f8104d;
+    border-style: solid;
+    border-color: white;
+    display: inline-block;
+    }
